@@ -1,0 +1,1 @@
+During this lab, I had encountered a lot of issues unfortunately. Other then those issues (I will explain in another GitHub), the class activity made a lot of sense. I learned a lot about password guessing and Nmap commands.
