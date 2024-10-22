@@ -1,0 +1,1 @@
+Lets go through lab 8.2:
