@@ -1,0 +1,1 @@
+This lab was really fun and I learned a some new NMAP commands. I always find it interesting when finding different vulnerabilities and exposing them just to see what mistakes were made and how we can learn from these mistakes. Getting a password and being able to ssh into goin's user was pretty cool also. I need to remind myself how nmap can do a lot for you. 
